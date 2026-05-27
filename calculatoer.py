@@ -6,4 +6,4 @@ class Shape:
         pass
 
     def __str__(self):
-        pass
+        return f"Shape: {type(self).__name__}\nArea: {self.get_area()}\nPerimeter: {self.get_perimeter()}"
