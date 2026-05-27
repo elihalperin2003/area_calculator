@@ -11,3 +11,6 @@ class Circle(Shape):
 
     def get_perimeter(self):
         return self.radius * 2 * math.pi
+
+    def __repr__(self):
+        return f"radius - {self.radius}"

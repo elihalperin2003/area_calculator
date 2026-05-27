@@ -11,3 +11,6 @@ class Hexagon(Shape):
 
     def get_perimeter(self):
         return 6 * self.side
+
+    def __repr__(self):
+        return f"side - {self.side}"

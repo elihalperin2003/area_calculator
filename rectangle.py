@@ -11,3 +11,6 @@ class Rectangle(Shape):
 
     def get_perimeter(self):
         return 2 * (self.width + self.height)
+
+    def __repr__(self):
+        return f"width - {self.width}. height - {self.height}"
