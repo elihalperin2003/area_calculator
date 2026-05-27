@@ -1,5 +1,5 @@
 class Shape:
-    def gat_area(self):
+    def get_area(self):
         pass
 
     def get_perimeter(self):
